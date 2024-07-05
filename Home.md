@@ -1,5 +1,5 @@
 Welcome to the Achievements wiki!
-![WhatsApp Image 2024-07-05 at 4 54 59 PM (1)](https://github.com/radha231/Achievements/assets/143729741/d63bd601-24f9-49dd-a54b-ed1cc442f526)
-![WhatsApp Image 2024-07-05 at 4 54 59 PM](https://github.com/radha231/Achievements/assets/143729741/9f99d492-9f7e-4bb1-86ee-0e1946ceaf20)
-![WhatsApp Image 2024-07-05 at 4 54 58 PM (1)](https://github.com/radha231/Achievements/assets/143729741/bcb54ae0-8ab7-42a7-acfc-2de77a6cb20c)
-![WhatsApp Image 2024-07-05 at 4 54 58 PM](https://github.com/radha231/Achievements/assets/143729741/9ff2a8b2-dd08-4c1e-a764-f5f1a63c27c1)
+![Internship Certificate](https://github.com/radha231/Achievements/assets/143729741/ef2b678c-09ac-4ba0-b949-e4ca5001c4f1)
+![kvpy certificate](https://github.com/radha231/Achievements/assets/143729741/06f6637a-f734-485b-9ef9-58b6cd502e84)
+![ITHO certificate](https://github.com/radha231/Achievements/assets/143729741/cc419b6e-d7ac-4c86-883a-1102952fbeeb)
+![Medals](https://github.com/radha231/Achievements/assets/143729741/3acff625-cfaa-4a0b-9d08-39b1d1362b7c)
